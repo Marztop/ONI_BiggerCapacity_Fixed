@@ -4,7 +4,7 @@
     <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
     <TargetFramework>net48</TargetFramework>
     <GameManagedPath Condition="'$(GameManagedPath)' == ''">D:/SteamLibrary/steamapps/common/OxygenNotIncluded/OxygenNotIncluded_Data/Managed</GameManagedPath>
-    <PLibPath Condition="'$(PLibPath)' == ''">C:/Users/Marztop/Documents/Klei/OxygenNotIncluded/mods/Steam/3757306688/PLib.dll</PLibPath>
+    <PLibPath Condition="'$(PLibPath)' == ''">$(MSBuildThisFileDirectory)../lib/PLib.dll</PLibPath>
   </PropertyGroup>
   <PropertyGroup>
     <LangVersion>12.0</LangVersion>

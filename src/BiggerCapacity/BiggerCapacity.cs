@@ -298,6 +298,11 @@ public partial class BiggerCapacity : UserMod2
 				case "LiquidMiniPump":
 					// PumpFlowPatch already sizes the buffer for the configured flow.
 					return;
+				case "SmallElectrobankDischarger":
+				case "LargeElectrobankDischarger":
+					// Holds exactly one 20 kg power bank. Fetches of unit-mass items
+					// smaller than one unit are never fulfilled, so scaling breaks delivery.
+					return;
 				default:
 					if (num == 1f)
 					{
