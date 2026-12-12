@@ -18,6 +18,9 @@
 /backup/
 /backups/
 
+# Local Steam Workshop upload package and publishing assets
+/workshop/
+
 # OS metadata
 Thumbs.db
 Desktop.ini

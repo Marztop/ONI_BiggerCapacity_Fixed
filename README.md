@@ -36,6 +36,58 @@
 
 能调管道却不能调泵，这显然不合理，所以现在也可以调整泵的容量。
 
-### 放电器无法装入移动电源修复
+### 放电器无法装入移动电源修复（2026-12-12，v2.0.4）
 
-`OtherMultiplier` 不为 1 时，袖珍放电器和大型放电器的储存容量会被一起缩放。放电器原本正好装一个 20 kg 的复用移动电源，容量小于 20 kg 时游戏不会把整件移动电源分配给运送任务，导致复制人和自动清扫器都不送电。现在两种放电器不再受倍率影响，保持原版容量。
+`OtherMultiplier` 不为 1 时，袖珍放电器和大型放电器的储存容量会被一起缩放。放电器原本正好装一个 20 kg 的复用移动电源，容量小于 20 kg 时游戏不会把移动电源分配给运送任务，导致复制人和自动清扫器都不往放电器里运送。现在两种放电器不再受倍率影响，保持原版容量。
+
+这是模组的github地址，如果它对你有帮助，请帮我点亮仓库的star，这对我很有意义
+
+[https://github.com/Marztop/ONI_BiggerCapacity_Fixed](https://github.com/Marztop/ONI_BiggerCapacity_Fixed)
+
+---
+
+# English — Bigger Capacity Fixed
+
+Based on BiggerCapacity, with fixes and improvements.
+
+Incompatible with the original BiggerCapacity. Please disable the original mod after installing this one.
+
+## Notes
+
+The configuration uses a separate path: `mods/settings/BiggerCapacityFixed/config.json`.
+
+On the first load, this mod will attempt to inherit multipliers and values from the original mod. You can adjust these values in the configuration file at the path above or through the in-game mod configuration menu.
+
+## Changes
+
+### In-game configuration interface
+
+After enabling Bigger Capacity Fixed on the game's Mods screen, use the “选项 / Options” button next to the mod to edit its configuration.
+
+### Generator multiplier fix
+
+The original mod scales `Generator.WattageRating` without scaling the generator's internal buffer capacity. For an 800 W generator, the original 800 J buffer caps high-multiplier power generation during each 0.2-second update. As a result, although `GeneratorMultiplier` can be adjusted, the maximum effective multiplier is only 5.
+
+### Transformer multiplier fix and separation
+
+Transformer scaling has been separated from `WireMultiplier`, and the original mod's bug that unintentionally stacked the generator multiplier has been fixed. The transformer multiplier, `TransformerMultiplier`, can now be configured independently.
+
+### Mini fridge and storage tile fixes
+
+In the original mod, mini fridges and storage tiles used `OtherMultiplier` and were not controlled by the fridge capacity or storage multiplier. They now use the storage multiplier, just like regular fridges, and have their own individual value settings.
+
+### Conduction panel fix
+
+Conduction panels were overlooked in the original mod. They now use the pipe multiplier and have their own value setting.
+
+### New gas and liquid pump adjustments, including mini pumps
+
+Being able to adjust pipes but not pumps clearly makes little sense, so pump capacities can now be adjusted as well.
+
+### Fix: dischargers not accepting power banks (2026-12-12, v2.0.4)
+
+When `OtherMultiplier` was not 1, the storage of the Compact Discharger and Large Discharger was scaled as well. A discharger holds exactly one 20 kg Eco Power Bank; with less than 20 kg of capacity the game never assigns a power bank to the delivery, so neither Duplicants nor Auto-Sweepers would fill it. Both dischargers are now excluded from the multiplier and keep their vanilla capacity.
+
+Here is the mod's GitHub repository. If this mod has helped you, please give the repository a star. It would mean a lot to me.
+
+[https://github.com/Marztop/ONI_BiggerCapacity_Fixed](https://github.com/Marztop/ONI_BiggerCapacity_Fixed)
