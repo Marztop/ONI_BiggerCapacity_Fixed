@@ -508,8 +508,19 @@ public partial class BiggerCapacity : UserMod2
 		new POptions().RegisterOptions(this, typeof(Config));
 		ROCKETRY.CARGO_CAPACITY_SCALE *= config.RocketCargoMultiplier;
 		Debug.Log((object)$"[BiggerCapacity] RocketCargo - multiplier {config.RocketCargoMultiplier}");
+		RegisterConduitCapacities();
 		harmony.PatchAll();
 		AnnouncePatches(harmony);
+	}
+
+	// Ronivan's Legacy (High Pressure Applications) caps bridges and damages pipes based
+	// on its own cached capacities. It reads these keys once all mods have loaded, so
+	// without them it assumes vanilla 1/10/20 kg. Values must be boxed as float.
+	private static void RegisterConduitCapacities()
+	{
+		PRegistry.PutData("ConduitCapacity_Gas", (float)(config.PipeMultiplier * config.Capacity.GasPipe));
+		PRegistry.PutData("ConduitCapacity_Liquid", (float)(config.PipeMultiplier * config.Capacity.LiquidPipe));
+		PRegistry.PutData("ConduitCapacity_Solid", (float)(config.ConveyorMultiplier * config.Capacity.ConveyorRails));
 	}
 
 	public static void AnnouncePatches(Harmony harmony)

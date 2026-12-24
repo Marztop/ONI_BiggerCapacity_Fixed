@@ -44,6 +44,10 @@
 
 `OtherMultiplier` 不为 1 时，带有多个内部储存的模组建筑（例如 Ronivan's Legacy 的高科技冰箱）会在读档后把玩家设置的储存上限重置为很小的数值。现在只有主储存会影响该设置。已经被重置的建筑需要手动重新设置一次。
 
+### 与 Ronivan's Legacy 高压管道的兼容修复（2026-12-24，v2.0.6）
+
+同时使用 Ronivan's Legacy 时，它仍按原版容量判断管道和运输轨道，导致液体管道过压损坏、管桥被限制在 10 kg、运输轨道和运输轨桥掉落物品。现在会把调整后的容量告知该模组。注意：实际容量 = 倍率 × 数值，例如 `PipeMultiplier`=4、`LiquidPipe`=10 时为 40 kg。
+
 这是模组的github地址，如果它对你有帮助，请帮我点亮仓库的star，这对我很有意义
 
 [https://github.com/Marztop/ONI_BiggerCapacity_Fixed](https://github.com/Marztop/ONI_BiggerCapacity_Fixed)
@@ -95,6 +99,10 @@ When `OtherMultiplier` was not 1, the storage of the Compact Discharger and Larg
 ### Fix: capacity setting reset on some modded buildings (2026-12-24, v2.0.5)
 
 When `OtherMultiplier` was not 1, modded buildings with several internal storages (such as the high-tech fridges from Ronivan's Legacy) had their storage limit reset to a very low value on load. Now only the main storage affects this setting. Buildings that were already reset need their limit set once more.
+
+### Fix: compatibility with Ronivan's Legacy high-pressure pipes (2026-12-24, v2.0.6)
+
+When used with Ronivan's Legacy, that mod still assumed vanilla capacities, so liquid pipes took overpressure damage, pipe bridges were capped at 10 kg, and conveyor rails and bridges dropped items. The adjusted capacities are now shared with it. Note: final capacity = multiplier × value, e.g. `PipeMultiplier`=4 and `LiquidPipe`=10 gives 40 kg.
 
 Here is the mod's GitHub repository. If this mod has helped you, please give the repository a star. It would mean a lot to me.
 
