@@ -318,7 +318,13 @@ public partial class BiggerCapacity : UserMod2
 					if (component2 != null)
 					{
 						__instance.capacityKg = num2;
-						component2.UserMaxCapacity = Mathf.Min(num2, component2.UserMaxCapacity);
+						// Buildings can carry several Storages (e.g. a modded fridge with a gas
+						// buffer). The capacity slider controls the first one, so the others
+						// must not clamp the player's setting to their own size.
+						if (((Component)__instance).GetComponent<Storage>() == __instance)
+						{
+							component2.UserMaxCapacity = Mathf.Min(num2, component2.UserMaxCapacity);
+						}
 						if (flag)
 						{
 							FuelTank component3 = ((Component)__instance).GetComponent<FuelTank>();

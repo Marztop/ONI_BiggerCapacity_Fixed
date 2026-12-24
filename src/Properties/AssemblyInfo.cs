@@ -13,5 +13,5 @@ using System.Runtime.Versioning;
 [assembly: AssemblyTrademark("")]
 [assembly: ComVisible(false)]
 [assembly: Guid("2cfad0e4-32c5-4e47-8477-aa9536b9c59d")]
-[assembly: AssemblyFileVersion("2.0.4.0")]
-[assembly: AssemblyVersion("2.0.4.0")]
+[assembly: AssemblyFileVersion("2.0.5.0")]
+[assembly: AssemblyVersion("2.0.5.0")]

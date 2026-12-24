@@ -40,6 +40,10 @@
 
 `OtherMultiplier` 不为 1 时，袖珍放电器和大型放电器的储存容量会被一起缩放。放电器原本正好装一个 20 kg 的复用移动电源，容量小于 20 kg 时游戏不会把移动电源分配给运送任务，导致复制人和自动清扫器都不往放电器里运送。现在两种放电器不再受倍率影响，保持原版容量。
 
+### 其他模组建筑的容量设置被重置修复（2026-12-24，v2.0.5）
+
+`OtherMultiplier` 不为 1 时，带有多个内部储存的模组建筑（例如 Ronivan's Legacy 的高科技冰箱）会在读档后把玩家设置的储存上限重置为很小的数值。现在只有主储存会影响该设置。已经被重置的建筑需要手动重新设置一次。
+
 这是模组的github地址，如果它对你有帮助，请帮我点亮仓库的star，这对我很有意义
 
 [https://github.com/Marztop/ONI_BiggerCapacity_Fixed](https://github.com/Marztop/ONI_BiggerCapacity_Fixed)
@@ -87,6 +91,10 @@ Being able to adjust pipes but not pumps clearly makes little sense, so pump cap
 ### Fix: dischargers not accepting power banks (2026-12-12, v2.0.4)
 
 When `OtherMultiplier` was not 1, the storage of the Compact Discharger and Large Discharger was scaled as well. A discharger holds exactly one 20 kg Eco Power Bank; with less than 20 kg of capacity the game never assigns a power bank to the delivery, so neither Duplicants nor Auto-Sweepers would fill it. Both dischargers are now excluded from the multiplier and keep their vanilla capacity.
+
+### Fix: capacity setting reset on some modded buildings (2026-12-24, v2.0.5)
+
+When `OtherMultiplier` was not 1, modded buildings with several internal storages (such as the high-tech fridges from Ronivan's Legacy) had their storage limit reset to a very low value on load. Now only the main storage affects this setting. Buildings that were already reset need their limit set once more.
 
 Here is the mod's GitHub repository. If this mod has helped you, please give the repository a star. It would mean a lot to me.
 
