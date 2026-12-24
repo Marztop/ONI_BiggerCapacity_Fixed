@@ -46,7 +46,7 @@
 
 ### 与 Ronivan's Legacy 高压管道的兼容修复（2026-12-24，v2.0.6）
 
-同时使用 Ronivan's Legacy 时，它仍按原版容量判断管道和运输轨道，导致液体管道过压损坏、管桥被限制在 10 kg、运输轨道和运输轨桥掉落物品。现在会把调整后的容量告知该模组。注意：实际容量 = 倍率 × 数值，例如 `PipeMultiplier`=4、`LiquidPipe`=10 时为 40 kg。
+现在同时使用 Ronivan's Legacy 时，会把调整后的容量告知该模组。
 
 这是模组的github地址，如果它对你有帮助，请帮我点亮仓库的star，这对我很有意义
 
@@ -102,7 +102,7 @@ When `OtherMultiplier` was not 1, modded buildings with several internal storage
 
 ### Fix: compatibility with Ronivan's Legacy high-pressure pipes (2026-12-24, v2.0.6)
 
-When used with Ronivan's Legacy, that mod still assumed vanilla capacities, so liquid pipes took overpressure damage, pipe bridges were capped at 10 kg, and conveyor rails and bridges dropped items. The adjusted capacities are now shared with it. Note: final capacity = multiplier × value, e.g. `PipeMultiplier`=4 and `LiquidPipe`=10 gives 40 kg.
+When used together with Ronivan's Legacy, the adjusted capacities are now shared with that mod.
 
 Here is the mod's GitHub repository. If this mod has helped you, please give the repository a star. It would mean a lot to me.
 
