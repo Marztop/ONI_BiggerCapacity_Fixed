@@ -50,7 +50,7 @@
 
 ---
 
-# English — Bigger Capacity Fixed
+# Bigger Capacity Fixed
 
 Based on BiggerCapacity, with fixes and improvements.
 
